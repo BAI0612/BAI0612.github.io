@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="utf-8">
+    <title>数字puzzle</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<!-- 小红书检索学习了一个placeholder的功能因为不知道输入框怎么做🤔 -->
+<!-- 这个puzzle代码的其他部分都是跟着之前课上的内容修改的 -->
+
+<body>
+
+    <h1>🤖 破解机器人的语言</h1>
+    <p>你好！我是一个数字谜题机器人。</p>
+    <p>当你跟我说一个数字时，我会按照自己的规律回答。</p>
+    <p>你说 2 ，机器人说 5</p>
+    <p>你说 3 ，机器人说 7</p>
+    <p>你说 4 ，机器人说 9</p>
+    <h2>现在轮到你了！</h2>
+    <p>如果你说 6 ，机器人会说多少？</p>
+
+    <form>
+        <p>你的答案：
+
+            <input id="answer" placeholder="输入一个数字">
+
+            <button onclick="提示()">来点提示</button>
+            <button type="button" onclick="number()">
+                让机器人回答
+            </button>
+    </form>
+
+    <div id="result">
+        🤖 我正在等待你的回答……
+    </div>
+
+
+</body>
+
+</html>
